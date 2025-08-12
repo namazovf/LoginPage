@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    background-color: #191A1C;
+    color: white;
+}
+
+.container {
+    margin: 0 auto;
+    margin-top: 30px;
+    border: 1px solid rgb(71, 69, 69);
+    width: 300px;
+    height: 644px;
+}
+
+.register_page {
+    margin-left: 10px;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;    
+    margin-bottom: 35px;
+    margin-top: 35px;
+}
+
+.text {
+    opacity: 0.8;
+}
+
+.text p {
+    margin-top: 5px;
+}
+
+#google{
+    width: 20px;
+}
+
+.button {
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    width: 270px;
+    height: 36px;
+    background: var(--Main-Dark_200, #2D2E30);
+    display: flex;
+    align-items: center;
+    margin-top: 16px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.button button {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 50px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.button p {
+    margin-left: 7px;
+    background-color: transparent;
+    color: white;
+    font-weight: 500;
+    margin-top: 3px;
+}
+
+.or{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    width: 268px;
+    color: wheat;
+    margin-bottom: 18px;
+}
+.or hr{
+    flex: auto;
+}
+
+.or span{
+    padding:0 8px;
+    font-size:15px;
+}
+
+.TopOfForm {
+    display: flex;
+    justify-content: space-between;
+}
+
+input {
+    width: 97%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background-color: transparent;
+    color: white;
+    margin-top: 13px;
+    margin-right: 15px;
+}
+
+.TopOfForm input {
+    width: 130px;
+    margin-top: 0px;
+}
+
+.register_Button button {
+    display: flex;
+    cursor: pointer;
+    width: 97%;
+    height: 30px;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    border: none;
+    color: white;
+    margin-top: 10px;
+    background: var(--Main-Dark_200, #4e62f6);
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.bottom {
+
+    margin-top: 10px;    
+}
+.bottom .span {
+    opacity: 0.5;
+}
+#Login p {
+    display: inline;
+    margin-left: 30px;
+    opacity: 1;
+    color: #4e62f6;
+    font-weight: 900;
+}
